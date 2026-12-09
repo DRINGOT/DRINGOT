@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Donovan Ringot — Lead DevOps &amp; Full-stack developer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner.svg">
+    <img src="banner-light.svg" width="100%" alt="Donovan Ringot — Lead DevOps &amp; Full-stack developer">
+  </picture>
 </p>
 <p align="center">
   <a href="https://github.com/DRINGOT/readme-typing-svg"><img alt="29y. 5+ years of coding experience, always learning new things" src="https://readme-typing-svg.demolab.com/?lines=29y.%205%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=520&height=45&color=F85D7F&vCenter=true&size=22"></a>
@@ -59,7 +62,10 @@ Hi, I'm **Donovan**. Lead DevOps by day, full-stack developer at heart: I build 
 
 ## 🚀 How I ship
 <p align="center">
-  <img src="pipeline.svg" width="100%" alt="How I ship: git push, GitHub Actions, Artifact Registry, ArgoCD, GKE">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="pipeline.svg">
+    <img src="pipeline-light.svg" width="100%" alt="How I ship: git push, GitHub Actions, Artifact Registry, ArgoCD, GKE">
+  </picture>
 </p>
 
 <br/>
@@ -127,5 +133,8 @@ Hi, I'm **Donovan**. Lead DevOps by day, full-stack developer at heart: I build 
 <br/>
 
 <p align="center">
-  <img src="footer.svg" width="100%" alt="Thanks for stopping by — see you in the next deploy.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="footer.svg">
+    <img src="footer-light.svg" width="100%" alt="Thanks for stopping by — see you in the next deploy.">
+  </picture>
 </p>

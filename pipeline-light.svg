@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="t">
+<title id="t">How I ship: git push, GitHub Actions, Artifact Registry, ArgoCD, GKE</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdf0f4"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#EE6A3C" stop-opacity=".7"/><stop offset="1" stop-color="#EE6A3C" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#000" stroke-opacity=".045"/></pattern>
+  <clipPath id="card"><rect width="1200" height="270" rx="20"/></clipPath>
+</defs>
+<style>
+.flow{animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-10}}
+.hit{opacity:0;animation:hit 6.0s linear infinite}
+@keyframes hit{0%{opacity:1}14%,100%{opacity:0}}
+.pod{opacity:.15;animation:pod 6.0s linear infinite}
+@keyframes pod{0%,4%{opacity:.15}8%,85%{opacity:1}95%,100%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.flow,.hit,.pod{animation:none}.pod{opacity:1}.pkt{display:none}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="270" fill="url(#bg)"/>
+  <rect width="1200" height="270" fill="url(#grid)"/>
+  <text x="48" y="46" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#57606a">// how I ship</text>
+  <text x="1152" y="46" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a"><tspan fill="#1a7f37">●</tspan> main · auto-sync</text>
+  <path class="flow" d="M224.0 130H280.0" stroke="#E0457B" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 6"/><path d="M273.0 125L280.0 130L273.0 135" stroke="#E0457B" stroke-opacity=".7" stroke-width="2" fill="none"/><path class="flow" d="M456.0 130H512.0" stroke="#E0457B" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 6"/><path d="M505.0 125L512.0 130L505.0 135" stroke="#E0457B" stroke-opacity=".7" stroke-width="2" fill="none"/><path class="flow" d="M688.0 130H744.0" stroke="#E0457B" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 6"/><path d="M737.0 125L744.0 130L737.0 135" stroke="#E0457B" stroke-opacity=".7" stroke-width="2" fill="none"/><path class="flow" d="M920.0 130H976.0" stroke="#E0457B" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 6"/><path d="M969.0 125L976.0 130L969.0 135" stroke="#E0457B" stroke-opacity=".7" stroke-width="2" fill="none"/><g class="pkt"><circle r="16" fill="url(#halo)"/><circle r="5" fill="#EE6A3C"/>
+  <animateMotion dur="6.0s" repeatCount="indefinite" path="M136.0 130H1064.0"/></g><g>
+  <rect x="48.0" y="78" width="176" height="156" rx="14" fill="#ffffff" fill-opacity="1" stroke="#1f2328" stroke-opacity=".12"/>
+  <rect class="hit" style="animation-delay:0.00s" x="48.0" y="78" width="176" height="156" rx="14" fill="none" stroke="#EE6A3C" stroke-width="2"/>
+  <g stroke="#1f2328" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="124.0" cy="114" r="5"/><circle cx="124.0" cy="142" r="5"/><circle cx="150.0" cy="124" r="5"/><path d="M124.0 119V137"/><path d="M150.0 129c0 8-8 10-21 12"/></g>
+  <text x="136.0" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">git push</text>
+  <text x="136.0" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a">feature → main</text>
+</g><g>
+  <rect x="280.0" y="78" width="176" height="156" rx="14" fill="#ffffff" fill-opacity="1" stroke="#1f2328" stroke-opacity=".12"/>
+  <rect class="hit" style="animation-delay:1.50s" x="280.0" y="78" width="176" height="156" rx="14" fill="none" stroke="#EE6A3C" stroke-width="2"/>
+  <g stroke="#1f2328" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="368.0" cy="128" r="18"/></g><path d="M362.0 119L377.0 128L362.0 137Z" fill="#1f2328"/>
+  <text x="368.0" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">GitHub Actions</text>
+  <text x="368.0" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a">test · build</text>
+</g><g>
+  <rect x="512.0" y="78" width="176" height="156" rx="14" fill="#ffffff" fill-opacity="1" stroke="#1f2328" stroke-opacity=".12"/>
+  <rect class="hit" style="animation-delay:3.00s" x="512.0" y="78" width="176" height="156" rx="14" fill="none" stroke="#EE6A3C" stroke-width="2"/>
+  <g stroke="#1f2328" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M600.0 108L618.0 118V138L600.0 148L582.0 138V118Z"/><path d="M582.0 118L600.0 128L618.0 118M600.0 128V148"/></g>
+  <text x="600.0" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">Artifact Registry</text>
+  <text x="600.0" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a">image:sha</text>
+</g><g>
+  <rect x="744.0" y="78" width="176" height="156" rx="14" fill="#ffffff" fill-opacity="1" stroke="#1f2328" stroke-opacity=".12"/>
+  <rect class="hit" style="animation-delay:4.50s" x="744.0" y="78" width="176" height="156" rx="14" fill="none" stroke="#EE6A3C" stroke-width="2"/>
+  <g stroke="#1f2328" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M848.0 124A16 16 0 0 0 819.0 118"/><path d="M816.0 132A16 16 0 0 0 845.0 138"/><path d="M819.0 109V118H828.0"/><path d="M845.0 147V138H836.0"/></g>
+  <text x="832.0" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">ArgoCD</text>
+  <text x="832.0" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a">GitOps sync</text>
+</g><g>
+  <rect x="976.0" y="78" width="176" height="156" rx="14" fill="#ffffff" fill-opacity="1" stroke="#1f2328" stroke-opacity=".12"/>
+  <rect class="hit" style="animation-delay:6.00s" x="976.0" y="78" width="176" height="156" rx="14" fill="none" stroke="#EE6A3C" stroke-width="2"/>
+  <g stroke="#1f2328" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="1064.0,108.0 1079.5,115.4 1083.6,132.2 1073.1,145.8 1055.9,146.3 1044.7,133.2 1047.8,116.2 1063.0,108.0"/><circle cx="1064.0" cy="128" r="4"/><path d="M1064.0 128L1064.0 117.0"/><path d="M1064.0 128L1072.5 121.1"/><path d="M1064.0 128L1074.8 130.3"/><path d="M1064.0 128L1069.0 137.8"/><path d="M1064.0 128L1059.5 138.0"/><path d="M1064.0 128L1053.4 130.8"/><path d="M1064.0 128L1055.1 121.5"/><path d="M1064.0 128L1063.4 117.0"/></g>
+  <text x="1064.0" y="182" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#1f2328">GKE</text>
+  <text x="1064.0" y="206" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#57606a">rolling deploy</text>
+</g><circle class="pod" style="animation-delay:0.00s" cx="1048.0" cy="248" r="4.5" fill="#1a7f37"/><circle class="pod" style="animation-delay:0.25s" cx="1064.0" cy="248" r="4.5" fill="#1a7f37"/><circle class="pod" style="animation-delay:0.50s" cx="1080.0" cy="248" r="4.5" fill="#1a7f37"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="269" rx="19.5" fill="none" stroke="#d0d7de"/>
+</svg>
