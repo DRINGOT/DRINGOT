@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="t">
+<title id="t">Thanks for stopping by — see you in the next deploy.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e1120"/><stop offset="1" stop-color="#1b1030"/></linearGradient>
+  <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#F85D7F" stop-opacity="0"/><stop offset=".5" stop-color="#F85D7F"/><stop offset="1" stop-color="#F8D866" stop-opacity="0"/></linearGradient>
+  <radialGradient id="pink"><stop offset="0" stop-color="#F85D7F" stop-opacity=".3"/><stop offset="1" stop-color="#F85D7F" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  <clipPath id="card"><rect width="1200" height="120" rx="20"/></clipPath>
+</defs>
+<style>
+.g{animation:drift 10s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-120px,10px)}}
+.sweep{animation:sweep 4s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:translateX(-300px)}to{transform:translateX(300px)}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.g,.sweep,.cur{animation:none}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="120" fill="url(#bg)"/>
+  <rect width="1200" height="120" fill="url(#grid)"/>
+  <circle class="g" cx="760" cy="60" r="240" fill="url(#pink)"/>
+  <rect class="sweep" x="300" y="0" width="600" height="2" fill="url(#line)"/>
+  <text x="600.0" y="52" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#8b949e"><tspan fill="#F85D7F">$</tspan> exit 0</text>
+  <text x="594.0" y="86" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3">Thanks for stopping by — see you in the next deploy.</text>
+  <rect class="cur" x="860.0" y="69" width="9" height="20" fill="#F8D866"/>
+</g>
+</svg>
